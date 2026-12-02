@@ -1,0 +1,152 @@
+
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap");
+
+:root {
+  font-family: "DM Sans", sans-serif;
+  color: #f1eef8;
+  background: #100e15;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  font-optical-sizing: auto;
+  font-weight: 400;
+
+  --background: #100e15;
+  --background-soft: #15121c;
+  --panel: #1b1724;
+  --panel-raised: #211c2b;
+  --panel-hover: #292235;
+
+  --border: #30283d;
+  --border-strong: #493b5e;
+
+  --text: #f1eef8;
+  --text-secondary: #c4bbd2;
+  --muted: #91889f;
+
+  --accent: #ad8cff;
+  --accent-hover: #c5adff;
+  --accent-soft: #382b50;
+
+  --success: #6ed6a0;
+  --warning: #f0c66e;
+  --danger: #f18b9a;
+  --info: #83b8f5;
+
+  --input-background: #14111b;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+
+  --shadow-card: 0 12px 30px rgb(0 0 0 / 18%);
+  --shadow-float: 0 18px 50px rgb(0 0 0 / 40%);
+
+  --content-width: 1400px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  min-height: 100%;
+  scroll-behavior: smooth;
+  scrollbar-color: #514365 var(--background);
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background:
+    radial-gradient(ellipse at 50% -25%, rgb(100 68 145 / 13%), transparent 55%),
+    var(--background);
+  color: var(--text);
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+body,
+button,
+input,
+select,
+textarea {
+  font-family: "DM Sans", sans-serif;
+}
+
+button,
+input,
+select,
+textarea {
+  font-size: inherit;
+}
+
+button {
+  color: inherit;
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+h1,
+h2,
+h3,
+h4,
+p {
+  overflow-wrap: anywhere;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  color: var(--text);
+  font-family: "Space Grotesk", sans-serif;
+  line-height: 1.2;
+}
+
+p {
+  margin-top: 0;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+input,
+select,
+textarea {
+  color: var(--text);
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #777083;
+  opacity: 1;
+}
+
+::selection {
+  background: #7958b5;
+  color: white;
+}
