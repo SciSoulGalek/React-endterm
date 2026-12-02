@@ -171,9 +171,9 @@ src/
 
 The application is deployed to GitHub Pages using GitHub Actions.
 
-Live application: https://scisoulgalek.github.io/React-homework-08/
+Live application: https://scisoulgalek.github.io/React-endterm/
 
-GitHub repository: https://github.com/SciSoulGalek/React-homework-08
+GitHub repository: https://github.com/SciSoulGalek/React-endterm
 
 GitHub Pages uses a generated `404.html` file to support direct navigation and page refreshes on React Router routes.
 

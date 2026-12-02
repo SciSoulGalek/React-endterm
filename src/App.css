@@ -2514,3 +2514,39 @@ section {
   background: rgba(255, 75, 105, 0.17);
   border-color: rgba(255, 100, 125, 0.6);
 }
+
+.game-card > .custom-game-add,
+.custom-game-controls > .custom-game-add {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: calc(100% - 30px);
+  min-height: 42px;
+  margin: 0 15px 15px;
+  padding: 10px 14px;
+  box-sizing: border-box;
+  border: 1px solid rgba(145, 100, 255, 0.45);
+  border-radius: 9px;
+  background: linear-gradient(135deg, #7650d9, #5635a8);
+  color: #fff;
+  font-size: 0.9rem;
+  font-weight: 600;
+  line-height: 1.2;
+  text-align: center;
+  cursor: pointer;
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+.game-card > .custom-game-add:hover:not(:disabled),
+.custom-game-controls > .custom-game-add:hover:not(:disabled) {
+  background: linear-gradient(135deg, #8965ed, #6847c2);
+}
+
+.game-card > .custom-game-add:disabled,
+.custom-game-controls > .custom-game-add:disabled {
+  background: rgba(120, 105, 150, 0.25);
+  border-color: rgba(160, 145, 185, 0.2);
+  color: #aaa3ba;
+  cursor: not-allowed;
+}
