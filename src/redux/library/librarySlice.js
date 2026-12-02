@@ -6,13 +6,25 @@ import {
   updateUserGameStatus,
 } from "../../services/libraryService";
 
+function getErrorMessage(error) {
+  if (
+    !navigator.onLine ||
+    error.code === "unavailable" ||
+    error.code === "network-request-failed"
+  ) {
+    return "No internet connection.";
+  }
+
+  return error.message || "Something went wrong.";
+}
+
 export const fetchLibrary = createAsyncThunk(
   "library/fetchLibrary",
   async ({ uid, query }, { rejectWithValue }) => {
     try {
       return await getUserLibrary(uid, query);
     } catch (error) {
-      return rejectWithValue(error.message);
+      return rejectWithValue(getErrorMessage(error));
     }
   },
 );
@@ -23,7 +35,7 @@ export const addGameToLibrary = createAsyncThunk(
     try {
       return await addToUserLibrary(uid, gameId, status, sourceType);
     } catch (error) {
-      return rejectWithValue(error.message);
+      return rejectWithValue(getErrorMessage(error));
     }
   },
 );
@@ -34,7 +46,7 @@ export const removeGameFromLibrary = createAsyncThunk(
     try {
       return await removeFromUserLibrary(uid, gameId, sourceType);
     } catch (error) {
-      return rejectWithValue(error.message);
+      return rejectWithValue(getErrorMessage(error));
     }
   },
 );
@@ -45,7 +57,7 @@ export const changeGameStatus = createAsyncThunk(
     try {
       return await updateUserGameStatus(uid, id, status, sourceType);
     } catch (error) {
-      return rejectWithValue(error.message);
+      return rejectWithValue(getErrorMessage(error));
     }
   },
 );
